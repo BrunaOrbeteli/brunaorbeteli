@@ -94,7 +94,7 @@ Agente conversacional: regras + GPT-2 para respostas inteligentes.
 
 ## 💌 Contato
 
-📧 **Email:** *colocar aqui*  
+📧 **Email:** *brunacalefi@gmail.com*  
 🔗 **LinkedIn:** *linkedin.com/in/brunaorbeteli*  
 💼 Aberta para oportunidades em IA, Data Science e Cybersecurity.
 
